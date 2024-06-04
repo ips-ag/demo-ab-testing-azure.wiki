@@ -6,6 +6,7 @@ A/B testing, also known as split testing, is a method of comparing two versions 
 ## Techstack
 - C#
 - dotnet
+- Azure Cloud
 - Typescript
 
 ## Considerations
